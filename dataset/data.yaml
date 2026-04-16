@@ -1,0 +1,22 @@
+names:
+- Damaged Pole
+- Damaged concrete
+- Damaged signs
+- Dead Animal-Carcass
+- Garbage-litter
+- Graffiti or vandalism
+- Illegal parking
+- Obstacle-fallenTrees
+- crack
+- potholes
+- speed-bump
+nc: 11
+roboflow:
+  license: Private
+  project: snehas-workspace-l0ric
+  url: https://app.roboflow.com/snehas-workspace-l0ric/snehas-workspace-l0ric/dataset
+  version: dataset
+  workspace: snehas-workspace-l0ric
+test: ./test/images
+train: ./train/images
+val: ./valid/images
